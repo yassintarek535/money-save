@@ -1,0 +1,119 @@
+/* mid screens */
+@media (max-width: 1277.6px) {
+  /* Sidebar icons only */
+  .container {
+    grid-template-columns: 90px 1fr;
+  }
+
+  .side-menu-header-text,
+  .main-page-links span,
+  .fast-measures h6,
+  .fast-measures-links span {
+    display: none;
+  }
+
+  .main-page-links,
+  .fast-measures-links {
+    justify-content: center;
+  }
+
+  .home-container {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas:
+      "nav-bar nav-bar nav-bar nav-bar nav-bar nav-bar"
+      "card-balance card-balance card-income card-income card-expenses card-expenses"
+      "recent-activity recent-activity recent-activity spending-chart spending-chart spending-chart"
+      "transactions transactions transactions transactions transactions transactions"
+      "monthly-bills monthly-bills monthly-bills account-summary account-summary account-summary"
+      "budget-overview budget-overview budget-overview payment-methods payment-methods payment-methods";
+  }
+
+  .spending-chart,
+  .recent-activity,
+  .account-summary,
+  .monthly-bills,
+  .budget-overview {
+    height: 100%;
+  }
+  .overview-left {
+    margin-top: 0px;
+  }
+  .category-overview-left {
+    margin-top: 0px;
+  }
+  .transactions {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #9ca3af4d transparent;
+  }
+
+  .transactions-table {
+    min-width: 600px;
+  }
+}
+
+/* mobile view */
+@media (max-width: 760px) {
+  /* Remove sidebar */
+  .side-menu {
+    display: none;
+  }
+
+  .nav-bar {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .right-side,
+  .left-side {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+
+  .right-side-text h3 {
+    font-size: 24px;
+  }
+
+  * {
+    min-width: 0;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas: "home-screen";
+  }
+
+  .home-container {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    grid-template-areas:
+      "nav-bar"
+      "card-balance"
+      "card-income"
+      "card-expenses"
+      "recent-activity"
+      "transactions"
+      "monthly-bills"
+      "budget-overview"
+      "spending-chart"
+      "account-summary"
+      "payment-methods";
+    gap: 20px;
+  }
+
+  .nav-bar,
+  .card-balance,
+  .card-income,
+  .card-expenses,
+  .spending-chart,
+  .recent-activity,
+  .transactions,
+  .account-summary,
+  .monthly-bills,
+  .payment-methods,
+  .budget-overview {
+    width: 100%;
+    margin: 0;
+  }
+}
